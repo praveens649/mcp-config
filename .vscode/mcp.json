@@ -1,0 +1,15 @@
+
+{
+  "servers": {
+    "clientops-mcp": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "--import",
+        "tsx",
+        "src/server.ts"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
